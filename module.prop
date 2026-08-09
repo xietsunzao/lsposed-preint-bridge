@@ -1,0 +1,7 @@
+id=lsposed_preint_bridge
+name=LSPosed Preint Bridge
+version=1.0
+versionCode=1
+author=xietsunzao
+description=Bridges LSPosed to Magisk preint for permanent compatibility on devices with timing issues. Automatically applies preint mount and SELinux fixes on every boot.
+updateJson=
